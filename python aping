@@ -1,0 +1,293 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyNbBqDr2vYzqoM6CAnYy9tt",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/sandeepkumarnayeni-sketch/power-bi/blob/main/python%20aping\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 2,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "1X_HDA8ZA1gO",
+        "outputId": "ba768916-939e-4699-85e2-a66e2219e774"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "this is the char of the strl e\n"
+          ]
+        }
+      ],
+      "source": [
+        "strl  = \"sandeepkumar\"\n",
+        "print('this is the char of the strl',strl[5])"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#length\n",
+        "concate"
+      ],
+      "metadata": {
+        "id": "-z_Fvw_aCJ_z"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "string  = \"sandeepkumar\"\n",
+        "print(len(string1))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "UPoGA9XACLsy",
+        "outputId": "52519b7f-ea99-44ba-8e48-f081bbcd37fd"
+      },
+      "execution_count": 12,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "12\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "string  =  \"sandeepk\"\n",
+        "print('this is the no of char',len(string))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "aNiWQTrMGU4a",
+        "outputId": "6230e9db-c785-4fc2-f918-28f593a24e71"
+      },
+      "execution_count": 14,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "this is the no of char 8\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "strl = \"sandeepk\"\n",
+        "\n",
+        "print(\" this is the exact char no\" , strl[5])"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "A15gILUuGrGj",
+        "outputId": "260b5496-d6dc-4a7f-cf1d-43fecd74d634"
+      },
+      "execution_count": 26,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            " this is the exact char no e\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "string  = \"sandeepkumar\"\n",
+        "\n",
+        "print(\"this is count of char\",len(string))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Uem_9Sg2HtvK",
+        "outputId": "ed467072-53fa-4e36-c0ce-d9704c0ab2d5"
+      },
+      "execution_count": 28,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "this is count of char 12\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a  = \"Account\"\n",
+        "\n",
+        "b  = \" experts\"\n",
+        "\n",
+        "print(a + b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ckZEfF1PISqW",
+        "outputId": "31255f69-ab53-4d1c-f23d-c1b2a058a380"
+      },
+      "execution_count": 34,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Account experts\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a  =  \"   Hello\"\n",
+        "\n",
+        "print(a * 3)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "8rE4OXIwLaag",
+        "outputId": "3bafa78a-721e-4775-9b0f-b4448b26dd76"
+      },
+      "execution_count": 41,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "   Hello   Hello   Hello\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = \"accounts expert team\"\n",
+        "\n",
+        "print(a.upper())\n",
+        "print(a.lower())\n",
+        "print(a.swapcase())\n",
+        "print(a.title())"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "eBkFkp0-Oypb",
+        "outputId": "7870191e-83bc-4899-94d5-6d5b664f1e7d"
+      },
+      "execution_count": 47,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "ACCOUNTS EXPERT TEAM\n",
+            "accounts expert team\n",
+            "ACCOUNTS EXPERT TEAM\n",
+            "Accounts Expert Team\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a  =\"iloveindia\"\n",
+        "print(a.find(\"india\"))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "WLsH8yFhSsF9",
+        "outputId": "fa687446-67d4-435c-a442-de8fcc3965bd"
+      },
+      "execution_count": 50,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "5\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = \"accounts Experts\"\n",
+        "print(a.replace(\"accounts\",\"team\"))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "97cFdaqZTVx0",
+        "outputId": "a51c8946-d155-4ed4-8e63-7b60b826f378"
+      },
+      "execution_count": 51,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "team Experts\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
